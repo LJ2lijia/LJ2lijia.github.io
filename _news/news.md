@@ -1,6 +1,10 @@
 ---
 category: news
 items:
+  - title: "Our two papers are accepted by ICLR 2027."
+    date: 2026-12-17
+  - title: "My doctorate dissertation is selected into the 2026 CCF Doctoral Dissertation Incentive Program."
+    date: 2026-12-17
   - title: "Our paper 'To See is Not to Master: Teaching LLMs to Use Private Libraries for Code Generation' has been accepted by TOSEM."
     date: 2026-10-29
   - title: "Our three papers are directly accepted by ICSE 2027 and one paper is under major revision."

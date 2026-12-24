@@ -6,7 +6,7 @@ pub:            "The 40th Annual AAAI Conference on Artificial Intelligence (AAA
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'
 pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Oral (Top 3%)</span>'
-pub_date:       "40(44), 38111-38119, 2026"
+pub_date:       "Volume 40, Issue 44, Pages 38111-38119, March 2026"
 
 # abstract: >-
 #   Photo by Pineapple Supply Co. on Unsplash. Please put a tldr (too-long-didnt-read, 1~2 sentences) of your publication here. It is not recommended to put the actual abstract here because it is usually too long to fit in. $\LaTeX$ is supported. $a=b+c$.
